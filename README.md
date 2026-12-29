@@ -1,5 +1,7 @@
 # Every multiset of three gaps tiles the integers
 
+[![DOI](https://zenodo.org/badge/github/1517083059.svg)](https://doi.org/10.5281/zenodo.25766527)
+
 Take three distances, for example 1, 3 and 5. A **tile** is a set of four integers whose neighbours are 1, 3 and 5 apart, **in any order**. Can such tiles cover all integers, each exactly once?
 
 ![Four tiles with the gaps 1, 3 and 5 cover the numbers 0 to 15](example.svg)
