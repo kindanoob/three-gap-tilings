@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" width="560" height="640" role="img" aria-label="Examples for the four cases with u not equal to 3." xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="560" height="640" fill="#fff"/>
+<g font-family="Arial, sans-serif">
+<text x="20" y="25" font-size="13" text-anchor="start" font-weight="bold" fill="#222">1.  r = 17, u = 5: t = 2</text>
+<rect x="20" y="37" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">0</text>
+<rect x="56" y="37" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">1</text>
+<rect x="92" y="37" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="110.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">2</text>
+<rect x="128" y="37" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="146.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">3</text>
+<rect x="164" y="37" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="182.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">4</text>
+<rect x="20" y="73" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">5</text>
+<rect x="56" y="73" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">6</text>
+<rect x="92" y="73" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="110.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">7</text>
+<rect x="128" y="73" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="146.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">8</text>
+<rect x="164" y="73" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="182.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">9</text>
+<rect x="20" y="109" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">10</text>
+<rect x="56" y="109" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">11</text>
+<rect x="92" y="109" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="110.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">12</text>
+<rect x="128" y="109" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="146.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">13</text>
+<rect x="164" y="109" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="182.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">14</text>
+<rect x="20" y="145" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="168.0" font-size="14" text-anchor="middle" fill="#222">15</text>
+<rect x="56" y="145" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="168.0" font-size="14" text-anchor="middle" fill="#222">16</text>
+<text x="20" y="199" font-size="12" text-anchor="start" fill="#222">rows moved by u</text>
+<text x="290" y="25" font-size="13" text-anchor="start" font-weight="bold" fill="#222">2.  r = 16, u = 5: t = 1, c = 3</text>
+<rect x="290" y="37" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="308.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">0</text>
+<rect x="326" y="37" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="344.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">1</text>
+<rect x="362" y="37" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="380.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">2</text>
+<rect x="398" y="37" width="36" height="36" fill="#bfe0c7" stroke="#777"/>
+<text x="416.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">3</text>
+<rect x="434" y="37" width="36" height="36" fill="#bfe0c7" stroke="#777"/>
+<text x="452.0" y="60.0" font-size="14" text-anchor="middle" fill="#222">4</text>
+<rect x="290" y="73" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="308.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">5</text>
+<rect x="326" y="73" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="344.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">6</text>
+<rect x="362" y="73" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="380.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">7</text>
+<rect x="398" y="73" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="416.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">8</text>
+<rect x="434" y="73" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="452.0" y="96.0" font-size="14" text-anchor="middle" fill="#222">9</text>
+<rect x="290" y="109" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="308.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">10</text>
+<rect x="326" y="109" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="344.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">11</text>
+<rect x="362" y="109" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="380.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">12</text>
+<rect x="398" y="109" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="416.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">13</text>
+<rect x="434" y="109" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="452.0" y="132.0" font-size="14" text-anchor="middle" fill="#222">14</text>
+<rect x="290" y="145" width="36" height="36" fill="#bfe0c7" stroke="#777"/>
+<text x="308.0" y="168.0" font-size="14" text-anchor="middle" fill="#222">15</text>
+<text x="290" y="199" font-size="12" text-anchor="start" fill="#222">rows moved by u, green: 3-chain</text>
+<text x="20" y="235" font-size="13" text-anchor="start" font-weight="bold" fill="#222">3.  r = 13, u = 6: rows of v = 5</text>
+<rect x="20" y="247" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">0</text>
+<rect x="56" y="247" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">1</text>
+<rect x="92" y="247" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="110.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">2</text>
+<rect x="128" y="247" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="146.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">3</text>
+<rect x="164" y="247" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="182.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">4</text>
+<rect x="20" y="283" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">5</text>
+<rect x="56" y="283" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">6</text>
+<rect x="92" y="283" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="110.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">7</text>
+<rect x="128" y="283" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="146.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">8</text>
+<rect x="164" y="283" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="182.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">9</text>
+<rect x="20" y="319" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="342.0" font-size="14" text-anchor="middle" fill="#222">10</text>
+<rect x="56" y="319" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="342.0" font-size="14" text-anchor="middle" fill="#222">11</text>
+<rect x="92" y="319" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="110.0" y="342.0" font-size="14" text-anchor="middle" fill="#222">12</text>
+<text x="20" y="373" font-size="12" text-anchor="start" fill="#222">rows moved by v</text>
+<text x="290" y="235" font-size="13" text-anchor="start" font-weight="bold" fill="#222">4a.  r = 19, u = 5: t = 4, C = 4</text>
+<rect x="290" y="247" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="308.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">0</text>
+<rect x="326" y="247" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="344.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">1</text>
+<rect x="362" y="247" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="380.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">2</text>
+<rect x="398" y="247" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="416.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">3</text>
+<rect x="434" y="247" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="452.0" y="270.0" font-size="14" text-anchor="middle" fill="#222">4</text>
+<rect x="290" y="283" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="308.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">5</text>
+<rect x="326" y="283" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="344.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">6</text>
+<rect x="362" y="283" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="380.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">7</text>
+<rect x="398" y="283" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="416.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">8</text>
+<rect x="434" y="283" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="452.0" y="306.0" font-size="14" text-anchor="middle" fill="#222">9</text>
+<rect x="290" y="319" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="308.0" y="342.0" font-size="14" text-anchor="middle" fill="#222">10</text>
+<rect x="326" y="319" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="344.0" y="342.0" font-size="14" text-anchor="middle" fill="#222">11</text>
+<rect x="362" y="319" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="380.0" y="342.0" font-size="14" text-anchor="middle" fill="#222">12</text>
+<rect x="398" y="319" width="36" height="36" fill="#bfe0c7" stroke="#777"/>
+<text x="416.0" y="342.0" font-size="14" text-anchor="middle" fill="#222">13</text>
+<rect x="434" y="319" width="36" height="36" fill="#bfe0c7" stroke="#777"/>
+<text x="452.0" y="342.0" font-size="14" text-anchor="middle" fill="#222">14</text>
+<rect x="290" y="355" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="308.0" y="378.0" font-size="14" text-anchor="middle" fill="#222">15</text>
+<rect x="326" y="355" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="344.0" y="378.0" font-size="14" text-anchor="middle" fill="#222">16</text>
+<rect x="362" y="355" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="380.0" y="378.0" font-size="14" text-anchor="middle" fill="#222">17</text>
+<rect x="398" y="355" width="36" height="36" fill="#bfe0c7" stroke="#777"/>
+<text x="416.0" y="378.0" font-size="14" text-anchor="middle" fill="#222">18</text>
+<text x="290" y="409" font-size="12" text-anchor="start" fill="#222">rows moved by u, green: 3-chain</text>
+<text x="20" y="445" font-size="13" text-anchor="start" font-weight="bold" fill="#222">4b.  r = 14, u = 5: C = 3, rows of v = 4</text>
+<rect x="20" y="457" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="480.0" font-size="14" text-anchor="middle" fill="#222">0</text>
+<rect x="56" y="457" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="480.0" font-size="14" text-anchor="middle" fill="#222">1</text>
+<rect x="92" y="457" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="110.0" y="480.0" font-size="14" text-anchor="middle" fill="#222">2</text>
+<rect x="128" y="457" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="146.0" y="480.0" font-size="14" text-anchor="middle" fill="#222">3</text>
+<rect x="20" y="493" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="516.0" font-size="14" text-anchor="middle" fill="#222">4</text>
+<rect x="56" y="493" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="516.0" font-size="14" text-anchor="middle" fill="#222">5</text>
+<rect x="92" y="493" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="110.0" y="516.0" font-size="14" text-anchor="middle" fill="#222">6</text>
+<rect x="128" y="493" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="146.0" y="516.0" font-size="14" text-anchor="middle" fill="#222">7</text>
+<rect x="20" y="529" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="552.0" font-size="14" text-anchor="middle" fill="#222">8</text>
+<rect x="56" y="529" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="552.0" font-size="14" text-anchor="middle" fill="#222">9</text>
+<rect x="92" y="529" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="110.0" y="552.0" font-size="14" text-anchor="middle" fill="#222">10</text>
+<rect x="128" y="529" width="36" height="36" fill="#f6d3a6" stroke="#777"/>
+<text x="146.0" y="552.0" font-size="14" text-anchor="middle" fill="#222">11</text>
+<rect x="20" y="565" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="38.0" y="588.0" font-size="14" text-anchor="middle" fill="#222">12</text>
+<rect x="56" y="565" width="36" height="36" fill="#bcd4ee" stroke="#777"/>
+<text x="74.0" y="588.0" font-size="14" text-anchor="middle" fill="#222">13</text>
+<text x="20" y="619" font-size="12" text-anchor="start" fill="#222">rows moved by v</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4YTY2NGU4ZC00MjNmLTRhMzAtYjA5Mi0yMTllYmNmMWFkYzYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOugAmjkavotY4RZ2/gnN2kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0MGZiZmZmOS1iODRmLTQyYjYtYjdmMC1jODJiYmNiNTIxOTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNok9wfZmc+DwnI2fI1RfJd3QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6kw3JCxssWpoVEg9dZEhE93KqlrVkueAiviDrp5yaP2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLVVoubPbRrLgYJVh5enITYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBka3PZQ2dEwymH24tZUgEfLBkuPjEStfjaLmfrS1Mc4ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTZsZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhhNjY0ZThkLTQyM2YtNGEzMC1iMDkyLTIxOWViY2YxYWRjNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY5ZDJlNzRjLWRiZWItNDBjYi1hMzMzLWYwZjU4OGZlNjBjZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDqTDckLGyxamhUSD11kSET3cqqWtWS54CK+IOunnJo/aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggzd65Jl91ukLcd1lLshyMgDFevW95R+mKqsu6SIRa4RqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLAyMtpuO1pfbVWvnbtCyNJjPbSDIqKQauUaDb70ijwV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHYAR0ptj4gofcnOCxACtWA6pZ8aLHRaRQPuhF58janSUBncjx1w277x1AzL6NQ2R0UsODffWSKJ2xczKeCE97I=</c2pa:manifest></metadata></svg>
