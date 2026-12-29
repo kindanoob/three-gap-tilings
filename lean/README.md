@@ -17,7 +17,7 @@ Install [Lean](https://lean-lang.org/), open a terminal in this folder and run
     lake exe cache get
     lake build
 
-The first command downloads several GB. Lean prints many warnings about style and imports, which are harmless. At the end `lake build` prints what the theorems rely on. It should list only Lean's three standard axioms: `propext`, `Classical.choice`, `Quot.sound`.
+The first command downloads several GB. Lean prints many warnings about style and imports, which are harmless. `lake build` also prints what the theorems rely on, between the warnings. To see only these lines, run it again and filter the output, with `lake build | grep "depends on axioms"`, or in PowerShell with `lake build | Select-String "depends on axioms"`. They should list only Lean's three standard axioms: `propext`, `Classical.choice`, `Quot.sound`.
 
 | File | Content | In `PROOF.md` |
 |---|---|---|

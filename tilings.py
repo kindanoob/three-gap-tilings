@@ -109,13 +109,13 @@ def pieces(p, q, r):
             out += U(z, 3, 2)
             z += 6
         return out
-    if t == 0 or 2 <= t <= u - 2:                                           # (a)
+    if t == 0 or 2 <= t <= u - 2:                                           # case 1
         return U(0, t, c + 1) + U(t, u - t, c)
-    if t == 1 and c >= 3:                                                   # (b)
+    if t == 1 and c >= 3:                                                   # case 2
         return [("chain3", (u - 2) * s, y, x)] + U(0, u - 2, c) + U(2 * u - 2, 2, c - 1)
-    if t == 1:                                                              # (c)
+    if t == 1:                                                              # case 3
         return V(0, 3, 3) + V(3, v - 3, 2)
-    C = c + 1                                                               # (d)
+    C = c + 1                                                               # case 4: 4a if C >= 4, else 4b
     if C >= 4:
         return [("chain3", ((C - 1) * u - 2) * s, x, y)] + U(0, u - 2, C) + U(u - 2, 2, C - 2)
     return V(0, 2, 4) + V(2, v - 2, 3)
