@@ -38,7 +38,7 @@ This repository was developed under my direction with extensive assistance from 
 - **I** chose the problem from a list of candidates, supplied the journal version of the article by Choi, Jung and Kim, ran the Codex checks, asked for the Lean proof and decided how the work is published.
 - After publication, a separate session of Claude reviewed this repository, with its own test programs and a second Lean kernel (nanoda). It found no error and nine points of wording, which have been corrected.
 
-I reviewed the formal problem statement, the code and the write-up, and I take full responsibility for this repository.
+I read the formal problem statement and the proof, ran `check.py` and looked through the code. I did not verify every step of the proof myself. I take full responsibility for this repository.
 
 The mathematics is checked by machine:
 
